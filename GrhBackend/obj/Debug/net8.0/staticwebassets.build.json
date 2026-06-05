@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "67FPjJWb+qAylzsQHQf6RBp5H+9fE68lNGGBf+MW1O8=",
+  "Source": "GrhBackend",
+  "BasePath": "_content/GrhBackend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

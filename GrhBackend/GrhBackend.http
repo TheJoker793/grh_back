@@ -1,0 +1,6 @@
+@GrhBackend_HostAddress = http://localhost:5243
+
+GET {{GrhBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
